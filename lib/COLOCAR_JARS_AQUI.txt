@@ -1,0 +1,5 @@
+aqui los tres archivos JAR BINARIOS de MongoDB 5.14.0:
+- mongodb-driver-sync-5.14.0.jar
+- mongodb-driver-core-5.14.0.jar
+- bson-5.14.0.jar
+No usar archivos -javadoc.jar ni -sources.jar.
